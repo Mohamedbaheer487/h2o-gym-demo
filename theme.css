@@ -1,0 +1,41 @@
+/* H2O Gym - their club lights: near-black, electric blue, a touch of violet. Heavy condensed type. */
+:root{--scheme:dark;--bg:#06070d;--bg2:#0d0f1a;--card:#11131f;--line:rgba(255,255,255,.08);--line2:rgba(43,140,255,.4);--tx:#f2f4fa;--tx2:#cfd4e4;--mut:#8b91a8;--acc:#2b8cff;--acc2:#9a5cff;--accTx:#fff;--btn:#2b8cff;--in:#0b0d17;--glow:rgba(43,140,255,.12);--disp:'Anton',sans-serif;--dispAr:'Lemonada',var(--ar);--dispW:400;--r:14px;--rb:10px}
+html[lang=en] h1,html[lang=en] h2{font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:.95}
+html[lang=en] h1{font-size:clamp(52px,8vw,112px)}
+html[lang=ar] h1,html[lang=ar] h2{font-weight:700}
+em{font-style:normal;color:var(--acc)}
+.brand b{font-family:var(--disp);font-size:26px;letter-spacing:.04em}
+html[lang=ar] .brand b{font-family:var(--dispAr);font-size:20px}
+.hero.cine .hero-media:after{background:linear-gradient(90deg,rgba(4,5,10,.9),rgba(4,5,10,.15) 72%),linear-gradient(0deg,#06070d,transparent 35%)}
+html[dir=rtl] .hero.cine .hero-media:after{background:linear-gradient(270deg,rgba(4,5,10,.9),rgba(4,5,10,.15) 72%),linear-gradient(0deg,#06070d,transparent 35%)}
+.marquee{background:linear-gradient(90deg,#2b8cff,#9a5cff);border:0}.mq div{color:#fff;font-family:var(--disp);font-size:24px;text-transform:uppercase}html[lang=ar] .mq div{font-family:var(--dispAr);font-size:18px}.mq i{color:#06070d}
+.sv-panel,.why-c,.rv,.vcard,.book,.done{background:var(--card);border:1px solid var(--line)}
+.why-c .n{font-family:var(--disp);color:var(--acc);font-size:34px}
+.stars{color:#ffc53d}
+.foot{background:#030409}.foot .brand small,.foot .call{color:var(--acc)}
+/* week planner */
+.wk{max-width:1260px;margin:0 auto}
+.wk-ctl{display:grid;grid-template-columns:1.6fr auto 1.2fr;gap:18px;margin-bottom:18px}
+.wk-l{font-weight:700;font-size:13px;color:var(--tx2);margin-bottom:8px}
+.wk-seg{display:flex;flex-wrap:wrap;gap:4px;padding:4px;border-radius:12px;background:var(--in);border:1px solid var(--line)}
+.wk-seg button{flex:1;padding:10px 12px;border-radius:9px;font-weight:700;font-size:13px;color:var(--mut);white-space:nowrap}
+.wk-seg button.on{background:var(--acc);color:#fff;box-shadow:0 6px 20px -6px rgba(43,140,255,.7)}
+.wk-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:10px}
+.wk-d{position:relative;aspect-ratio:3/5;border-radius:16px;overflow:hidden;background:var(--card);border:1px solid var(--line);animation:wkIn .5s both}
+@keyframes wkIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.wk-d img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.wk-d:not(.rest):after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(4,5,10,.92),rgba(4,5,10,.1) 60%)}
+.wk-d>div{position:absolute;left:10px;right:10px;bottom:10px;z-index:1;display:grid;gap:2px}
+.wk-d small{font-size:11px;font-weight:700;color:var(--acc);text-transform:uppercase;letter-spacing:.06em}
+.wk-d b{font-family:var(--disp);font-weight:400;font-size:20px;line-height:1;text-transform:uppercase;color:#fff}
+html[lang=ar] .wk-d b{font-family:inherit;font-weight:700;font-size:15px}
+.wk-d span{font-size:12px;color:#cfd4e4}
+.wk-d em{font-size:11px;color:#b8d8ff;font-style:normal}
+.wk-d.rest{background:repeating-linear-gradient(135deg,#0b0d17 0 10px,#0e1120 10px 20px)}
+.wk-d.rest>div{top:50%;bottom:auto;transform:translateY(-50%);text-align:center}.wk-d.rest b{color:var(--mut)}
+.wk-note{font-size:13px;margin:12px 0}
+.wk-book{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;align-items:end;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.wk-ok{display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:#7ddc8a;margin-top:10px}
+.feat input,.feat select,.feat label{min-width:0}
+@media (max-width:1000px){.wk-ctl{grid-template-columns:1fr}.wk-grid{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:560px){.wk-grid{grid-template-columns:1fr 1fr}.wk-d{aspect-ratio:4/5}.wk-book{grid-template-columns:1fr}.top:not(.solid) .btn.pri{display:none}}
